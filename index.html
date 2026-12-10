@@ -41,6 +41,8 @@
   .na { color: #99948E; font-weight: 400; text-decoration: line-through; }
   .cite { margin: 0; font-size: 13px; color: var(--muted); }
   .ph { background: var(--panel); padding: 0 4px; }
+  .sec { font: 400 clamp(24px, 3.2vw, 32px)/1.2 var(--serif); margin: 56px 0 10px; padding-top: 32px; border-top: 1px solid var(--rule); }
+  .sec + .lede { margin-bottom: 28px; }
   footer { border-top: 1px solid var(--rule); padding: 20px 0 40px; font-size: 14px; color: var(--muted); }
   footer p { margin: 0 0 8px; max-width: 860px; }
   @media (max-width: 760px) {
@@ -55,7 +57,7 @@
   <div class="wrap">
     <img class="lockup" src="assets/cts-ifp-lockup.png" width="1200" height="77" alt="Center for Technology &amp; Statecraft | IFP">
     <h1>Figures: A US-China Net Assessment in AI Compute</h1>
-    <p class="lede">All 18 figures from the report. <strong>PNG</strong> images are 2,048 pixels wide, as in the report.
+    <p class="lede">All 18 figures from the report, plus six <a href="#figure-s1">supplementary figures</a>. <strong>PNG</strong> images are 2,048 pixels wide, as in the report.
     <strong>SVG</strong> and <strong>PDF</strong> versions are vector graphics with selectable text.</p>
     <p class="lede paper"><a href="https://techstatecraft.org/compute">Read the full report at techstatecraft.org/compute</a></p>
   </div>
@@ -169,6 +171,48 @@
       <h2><span class="num">Figure 18.</span> Pathway F: Remote access of US chips</h2>
       <p class="dl"><a href="figures/fig-18-impact-pathway-f.png" download>PNG <span class="sz">241 KB</span></a> <span class="sep">|</span> <a href="figures/fig-18-impact-pathway-f.svg" download>SVG <span class="sz">69 KB</span></a> <span class="sep">|</span> <a href="figures/fig-18-impact-pathway-f.pdf" download>PDF <span class="sz">56 KB</span></a></p>
       <p class="cite"><a href="https://techstatecraft.org/compute#ctsfig-ipf">See Figure 18 in the report</a></p>
+    </article>
+  </div>
+  <div class="wrap">
+    <h2 class="sec">Supplementary figures</h2>
+    <p class="lede">Six further figures that are not in the report. They use the report’s data and are PNG only.</p>
+  </div>
+  <div class="wrap grid">
+    <article class="card" id="figure-s1">
+      <a class="thumb" href="figures/supp-01-world-share-bandwidth.png"><img src="assets/thumbs/supp-01-world-share-bandwidth.jpg" width="960" height="540" loading="lazy" alt="Figure S1. H20 exports give China a far larger share of global AI memory bandwidth than of 8-bit compute"></a>
+      <h2><span class="num">Figure S1.</span> H20 exports give China a far larger share of global AI memory bandwidth than of 8-bit compute</h2>
+      <p class="dl"><a href="figures/supp-01-world-share-bandwidth.png" download>PNG <span class="sz">337 KB</span></a> <span class="sep">|</span> <span class="na" title="Not available for this figure">SVG</span> <span class="sep">|</span> <span class="na" title="Not available for this figure">PDF</span></p>
+      <p class="cite">Figure 7 with a second panel in memory bandwidth.</p>
+    </article>
+    <article class="card" id="figure-s2">
+      <a class="thumb" href="figures/supp-02-china-use-six-pathways.png"><img src="assets/thumbs/supp-02-china-use-six-pathways.jpg" width="960" height="540" loading="lazy" alt="Figure S2. US chips make up most of the compute Chinese companies use"></a>
+      <h2><span class="num">Figure S2.</span> US chips make up most of the compute Chinese companies use</h2>
+      <p class="dl"><a href="figures/supp-02-china-use-six-pathways.png" download>PNG <span class="sz">263 KB</span></a> <span class="sep">|</span> <span class="na" title="Not available for this figure">SVG</span> <span class="sep">|</span> <span class="na" title="Not available for this figure">PDF</span></p>
+      <p class="cite">Figure 8 extended with remote access (Pathway F).</p>
+    </article>
+    <article class="card" id="figure-s3">
+      <a class="thumb" href="figures/supp-03-legal-sales-by-year.png"><img src="assets/thumbs/supp-03-legal-sales-by-year.jpg" width="960" height="540" loading="lazy" alt="Figure S3. Legal US chip sales to China peaked in bandwidth in 2024"></a>
+      <h2><span class="num">Figure S3.</span> Legal US chip sales to China peaked in bandwidth in 2024</h2>
+      <p class="dl"><a href="figures/supp-03-legal-sales-by-year.png" download>PNG <span class="sz">198 KB</span></a> <span class="sep">|</span> <span class="na" title="Not available for this figure">SVG</span> <span class="sep">|</span> <span class="na" title="Not available for this figure">PDF</span></p>
+      <p class="cite">Data from Appendix A. The memory-bandwidth intervals are not in the report: we derived them from the report’s ranges for each chip family.</p>
+    </article>
+    <article class="card" id="figure-s4">
+      <a class="thumb" href="figures/supp-04-legal-vs-smuggled-by-year.png"><img src="assets/thumbs/supp-04-legal-vs-smuggled-by-year.jpg" width="960" height="540" loading="lazy" alt="Figure S4. Smuggled chips overtook legal US chip imports in China in 2025"></a>
+      <h2><span class="num">Figure S4.</span> Smuggled chips overtook legal US chip imports in China in 2025</h2>
+      <p class="dl"><a href="figures/supp-04-legal-vs-smuggled-by-year.png" download>PNG <span class="sz">162 KB</span></a> <span class="sep">|</span> <span class="na" title="Not available for this figure">SVG</span> <span class="sep">|</span> <span class="na" title="Not available for this figure">PDF</span></p>
+      <p class="cite">Data from Appendix A.</p>
+    </article>
+    <article class="card" id="figure-s5">
+      <a class="thumb" href="figures/supp-05-chinese-share-by-region.png"><img src="assets/thumbs/supp-05-chinese-share-by-region.jpg" width="960" height="540" loading="lazy" alt="Figure S5. Chinese companies use most AI compute in Southeast Asia"></a>
+      <h2><span class="num">Figure S5.</span> Chinese companies use most AI compute in Southeast Asia</h2>
+      <p class="dl"><a href="figures/supp-05-chinese-share-by-region.png" download>PNG <span class="sz">222 KB</span></a> <span class="sep">|</span> <span class="na" title="Not available for this figure">SVG</span> <span class="sep">|</span> <span class="na" title="Not available for this figure">PDF</span></p>
+      <p class="cite">Data from Appendix E.</p>
+    </article>
+    <article class="card" id="figure-s6">
+      <a class="thumb" href="figures/supp-06-china-with-without-controls.png"><img src="assets/thumbs/supp-06-china-with-without-controls.jpg" width="960" height="540" loading="lazy" alt="Figure S6. Export controls have cut China’s share of world AI compute"></a>
+      <h2><span class="num">Figure S6.</span> Export controls have cut China’s share of world AI compute</h2>
+      <p class="dl"><a href="figures/supp-06-china-with-without-controls.png" download>PNG <span class="sz">153 KB</span></a> <span class="sep">|</span> <span class="na" title="Not available for this figure">SVG</span> <span class="sep">|</span> <span class="na" title="Not available for this figure">PDF</span></p>
+      <p class="cite">Data from Section 4 and Appendix A.</p>
     </article>
   </div>
 </main>
